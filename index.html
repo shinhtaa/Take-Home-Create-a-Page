@@ -4,141 +4,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Version Control System Summary</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h3>Nama : Shinta Aulia Priyatna</h3>
-    <h3>NIM : 2401331</h3>
-    <h3>Kelas : 3A PSTI</h3>
-    <h1>Version Control System Summary</h1>
-    <h2>1. Pengertian Version Control System</h2>
-    <p>Version Control System, disebut juga revision control system atau source code 
-    management adalah sistem yang mengelola perubahan dari sebuah dokumen 
-    program computer, website dan kumpulan informasi lain. Karena sistem ini 
-    merekam perubahan yang terjadi pada sebuah dokumen atau sekumpulan 
-    dokumen dari waktu ke waktu maka dimungkinkan untuk kembali ke versi tertentu 
-    di kemudian hari. </p>
-    <p>- Local Version Control System</p>
-    <p>Metode version-control yang digunakan oleh banyak orang adalah menyalin 
-    dokumen ke folder lain. Pendekatan ini sangat umum karena sangat 
-    sederhana, tetapi juga sangat rentan terjadi kesalahan. Sangatlah mudah 
-    untuk lupa folder mana yang sedang digunakan dan secara tidak sengaja 
-    menulis ke dokumen yang salah atau menyalin dokumen yang tidak 
-    dimaksudkan. Untuk menyelesaikan masalah ini, programmer zaman dulu 
-    mengembangkan local VCSs yang memiliki sebuah database sederhana yang 
-    menyimpan seluruh perubahan terhadap dokumen dalam revision control. </p>
-    <p>- Centralized Version Control System </p>
-    <p>Masalah besar lainnya yang orang-orang temui adalah mereka perlu 
-    berkolaborasi untuk mengembangkan sebuah sistem. Untuk menangani 
-    masalah ini, Centralized Version Control System dikembangkan. Sistem ini memiliki sebuah server tunggal yang berisi seluruh versi dari dokumen, dan 
-    sejumlah orang yang mengunduh dokumen dari tersebut. Sistem ini menawarkan berbagai kelebihan, khususnya jika dibandingkan 
-    lokal Version Control System. Misalnya, semua orang tahu hingga batas 
-    tertentu apa yang orang lain lakukan dalam proyek. Akan tetapi, sistem ini juga 
-    memiliki kekurangan yang besar. Jika server mati dalam beberapa jam, maka 
-    pada jam-jam tersebut orang-orang tidak bisa berkolaborasi ataupun 
-    menyimpan perubahan yang telah dikerjakan. Jika hard disk dari database 
-    sentral corrupt dan tidak ada cadangan yang disimpan, maka seluruh hal yang 
-    dikerjakan akan hilang, kecuali rekaman Tunggal yang dimiliki secara lokal. </p>
-    <p>- Distributed Version Control System (DVCS)</p>
-    <p>Dalam DVCS (seperti Git, Mercurial, atau Darcs), klien tidak hanya 
-    mengunduh salinan terbaru dari dokumen; melainkan, menyalin seluruh 
-    repositori, termasuk riwayat lengkapnya. Oleh karena itu, jika server mati dan 
-    sistem-sistem ini berkolaborasi melalui server tersebut, repositori klien mana 
-    pun dapat disalin kembali ke server untuk memulihkannya. Setiap klon adalah 
-    cadangan lengkap dari semua data. Selain itu, banyak sistem ini mampu menangani beberapa repositori jarak jauh 
-    dengan baik, sehingga dapat berkolaborasi dengan kelompok orang yang 
-    berbeda secara bersamaan dalam proyek yang sama. </p>
-    <h2>2. Git</h2>
-    <p>Git adalah distributed version control software system yang mampu menangani 
-    perubahan dari source code atau data. Git sering digunakan untuk mengontrol 
-    source code oleh programmers yang secara berkolaborasi mengembangkan 
-    sistem. Terdapat tiga keadaan utama terkait keberadaan file: modified, staging, 
-    committed. </p>
-    <p>- modified artinya berkas telah diubah namun belum men-commit-nya 
-    ke database </p>
-    <p>- staging artinya file yang diubah pada versi saat ini telah ditandai untuk 
-    direkam pada commit selanjutnya </p>
-    <p>- committed artinya data telah secara aman disimpan di lokal database </p>
-    <h2>3. Github</h2>
-    <p>Github adalah sebuah platform yang memungkinkan developer untuk membuat, 
-    menyimpan, mengatur serta membagikan kode yang dibuat. Github 
-    menggunakan git untuk menyediakan distributed version control dan github 
-    sendiri menyediakan kontrol akses, tracking bug, software feature request, task 
-    management, continues integration serta wikis untuk setiap proyeknya.  </p>
-    <h2>4. Perintah Dasar pada Git</h2>
-    <p>a. Git Init</p>
-    <p>Git init berfungsi untuk membuat repository kosong yang baru atau mengubah 
-    folder yang telah ada menjadi sebuah git repository. </p>
-    <p>b. Git Add</p>
-    <p>Git add berfungsi untuk menambahkan dan mendata perubahan yang terjadi ke 
-    staging area, perubahan-perubahan yang sudah di-add inilah yang nantinya 
-    direkam pada saat commit dilakukan. 
-    <br>
-    git add . ➔ untuk menandai seluruh perubahan yang terjadi pada repo.
-    <br>
-    git add namafile.ekstensi ➔ untuk menandai file tertentu. </p>
-    <p>c. Git Status</p>
-    <p>Git status digunakan untuk mengecek daftar perubahan yang terjadi, baik yang 
-    sudah ditandai artinya sudah ditambahkan ke staging area melalui perintah git 
-    add ataupun yang belum. </p>
-    <p>d. Git Restore</p>
-    <p>Git restore digunakan untuk menghapus perubahan yang telah dilakukan.  
-    <br>
-    git restore . ➔ untuk menghapus seluruh perubahan yang telah dilakukan pada 
-    semua file yang dimodifikasi. 
-    <br>
-    git restore namaFile.ekstensi ➔ untuk menghapus perubahan pada file tertentu
-    <br>
-    Selain itu, git restore juga dapat menarik file yang telah masuk ke staging area 
-    sehingga perubahannya tidak akan direkam ketika commit dilakukan.  </p>
-    <p>e. Git Commit</p>
-    <p>Git commit berfungsi untuk menyimpan seluruh perubahan yang ada pada staging 
-    area. Pesan commit sebaiknya berisi penjelasan singkat mengenai perubahan yang 
-    dilakukan.  </p>
-    <p>f. Git Log</p>
-    <p>Git log digunakan untuk menampilkan daftar commit yang telah dilakukan pada 
-    repository. </p>
-    <p>g. Git Checkout</p>
-    <p>Git checkout berfungsi untuk beralih ke branch atau commit tertentu.  
-    Untuk beralih ke branch tertentu gunakan perintah 
-    <br>
-    Untuk beralih ke commit tertentu gunakan perintah </p>
-    <p>h. Git Branch</p>
-    <p>Setiap repository setidaknya mempunyai sebuah cabang yang merupakan cabang 
-    utama biasanya bernama main atau master, kita bisa membuat cabang 
-    tambahan dari cabang utama ini untuk mengembangkan fitur baru, memperbaiki 
-    bug, atau melakukan pekerjaan terpisah tanpa memengaruhi kode di cabang 
-    utama. Perintah untuk melihat branch yang ada pada repository 
-    <br>
-    Untuk membuat branch baru dapat menggunakan perintah </p>
-    <p>i. Git Merge</p>
-    <p>Git merge digunakan untuk menggabungkan branch, dapat dilakukan dengan 
-    perintah  </p>
-    <p>j. Git Push</p>
-    <p>Git push berfungsi untuk mengirim perubahan berupa commit yang dilakukan ke 
-    remote repository. Sebelum bisa melakukan push, kita harus mengatur alamat 
-    tujuan remote repository, cara untuk menambahkannya adalah
-    <br>
-    Setelah menambahkan alamat remote repository barulah push dapat dilakukan</p>
-    <p>k. Git Pull</p>
-    <p>Git pull merupakan kebalikan daripada git push, fungsinya adalah untuk 
-    mengambil perubahan dari remote repository dan biasanya digunakan untuk 
-    menggabungkan perubahan dari remote repository ke dalam repository lokal. 
-    Sebelum bisa melakukan pull, repository lokal harus telah terhubung dengan 
-    remote repository-nya. 
-    <br>
-    Untuk mengecek remote repository yang terhubung gunakan perintah: 
-    <br>
-    Selanjutnya, untuk melakukan pull gunakan perintah </p>
-    <p>l. Git Fetch</p>
-    <p>Git fetch memiliki fungsi yang mirip dengan git pull namun perintah ini hanya 
-    mengambil perubahan dari remote repository tanpa menggabungkannya 
-    Sama halnya dengan push dan pull, sebelum bisa menggunakan perintah fetch, 
-    kita harus terhubung terlebih dahulu dengan remote repository-nya. Berikut cara 
-    menggunakan perintah fetch </p>
-    <p>m. Git Clone</p>
-    <p>Git clone berfungsi untuk menyalin remote repository milik pribadi maupun milik 
-    orang lain (selama repository yang dimaksud public) ke komputer yang 
-    menjalankan perintah tersebut dan akan tersimpan secara lokal. Cara untuk 
-    melakukan clone adalah dengan menjalankan perintah </p>
+    <div class="profil">
+        <h3>Nama : Shinta Aulia Priyatna</h3>
+        <h3>NIM : 2401331</h3>
+        <h3>Kelas : 3A PSTI</h3>
+    </div>
+    <div class="materi">
+        <h1>Version Control System Summary</h1>
+        <h2>1. Pengertian <i>Version Control System</i></h2>
+        <p>Version Control System, disebut juga revision control system atau source code 
+        management adalah sistem yang mengelola perubahan dari sebuah dokumen 
+        program computer, website dan kumpulan informasi lain. Karena sistem ini 
+        merekam perubahan yang terjadi pada sebuah dokumen atau sekumpulan 
+        dokumen dari waktu ke waktu maka dimungkinkan untuk kembali ke versi tertentu 
+        di kemudian hari. </p>
+        <ul>
+            <li>Local Version Control System</li>
+        </ul>
+        <p>Metode version-control yang digunakan oleh banyak orang adalah menyalin 
+        dokumen ke folder lain. Pendekatan ini sangat umum karena sangat 
+        sederhana, tetapi juga sangat rentan terjadi kesalahan. Sangatlah mudah 
+        untuk lupa folder mana yang sedang digunakan dan secara tidak sengaja 
+        menulis ke dokumen yang salah atau menyalin dokumen yang tidak 
+        dimaksudkan. Untuk menyelesaikan masalah ini, programmer zaman dulu 
+        mengembangkan local VCSs yang memiliki sebuah database sederhana yang 
+        menyimpan seluruh perubahan terhadap dokumen dalam revision control. </p>
+        <ul>
+            <li>Centralized Version Control System</li>
+        </ul>
+        <p>Masalah besar lainnya yang orang-orang temui adalah mereka perlu 
+        berkolaborasi untuk mengembangkan sebuah sistem. Untuk menangani 
+        masalah ini, Centralized Version Control System dikembangkan. Sistem ini memiliki sebuah server tunggal yang berisi seluruh versi dari dokumen, dan 
+        sejumlah orang yang mengunduh dokumen dari tersebut. Sistem ini menawarkan berbagai kelebihan, khususnya jika dibandingkan 
+        lokal Version Control System. Misalnya, semua orang tahu hingga batas 
+        tertentu apa yang orang lain lakukan dalam proyek. Akan tetapi, sistem ini juga 
+        memiliki kekurangan yang besar. Jika server mati dalam beberapa jam, maka 
+        pada jam-jam tersebut orang-orang tidak bisa berkolaborasi ataupun 
+        menyimpan perubahan yang telah dikerjakan. Jika hard disk dari database 
+        sentral corrupt dan tidak ada cadangan yang disimpan, maka seluruh hal yang 
+        dikerjakan akan hilang, kecuali rekaman Tunggal yang dimiliki secara lokal. </p>
+        <ul>
+            <li>Distributed Version Control System (DVCS)</li>
+        </ul>
+        <p>Dalam DVCS (seperti Git, Mercurial, atau Darcs), klien tidak hanya 
+        mengunduh salinan terbaru dari dokumen; melainkan, menyalin seluruh 
+        repositori, termasuk riwayat lengkapnya. Oleh karena itu, jika server mati dan 
+        sistem-sistem ini berkolaborasi melalui server tersebut, repositori klien mana 
+        pun dapat disalin kembali ke server untuk memulihkannya. Setiap klon adalah 
+        cadangan lengkap dari semua data. Selain itu, banyak sistem ini mampu menangani beberapa repositori jarak jauh 
+        dengan baik, sehingga dapat berkolaborasi dengan kelompok orang yang 
+        berbeda secara bersamaan dalam proyek yang sama. </p>
+        <h2>2. Git</h2>
+        <p>Git adalah distributed version control software system yang mampu menangani 
+        perubahan dari source code atau data. Git sering digunakan untuk mengontrol 
+        source code oleh programmers yang secara berkolaborasi mengembangkan 
+        sistem. Terdapat tiga keadaan utama terkait keberadaan file: modified, staging, 
+        committed. </p>
+        <ul>
+            <li>modified artinya berkas telah diubah namun belum men-commit-nya ke database </li>
+            <li>staging artinya file yang diubah pada versi saat ini telah ditandai untuk direkam pada commit selanjutnya</li>
+            <li>committed artinya data telah secara aman disimpan di lokal database</li>
+        </ul>
+        <h2>3. Github</h2>
+        <p>Github adalah sebuah platform yang memungkinkan developer untuk membuat, 
+        menyimpan, mengatur serta membagikan kode yang dibuat. Github 
+        menggunakan git untuk menyediakan distributed version control dan github 
+        sendiri menyediakan kontrol akses, tracking bug, software feature request, task 
+        management, continues integration serta wikis untuk setiap proyeknya.  </p>
+        <h2>4. Perintah Dasar pada Git</h2>
+        <p>a. Git Init</p>
+        <p>Git init berfungsi untuk membuat repository kosong yang baru atau mengubah 
+        folder yang telah ada menjadi sebuah git repository. </p>
+        <p>b. Git Add</p>
+        <p>Git add berfungsi untuk menambahkan dan mendata perubahan yang terjadi ke 
+        staging area, perubahan-perubahan yang sudah di-add inilah yang nantinya 
+        direkam pada saat commit dilakukan. </p>
+        <p>c. Git Status</p>
+        <p>Git status digunakan untuk mengecek daftar perubahan yang terjadi, baik yang 
+        sudah ditandai artinya sudah ditambahkan ke staging area melalui perintah git 
+        add ataupun yang belum. </p>
+        <p>d. Git Restore</p>
+        <p>Git restore digunakan untuk menghapus perubahan yang telah dilakukan. Selain itu, git restore juga dapat menarik file yang telah masuk ke staging area 
+        sehingga perubahannya tidak akan direkam ketika commit dilakukan.  </p>
+        <p>e. Git Commit</p>
+        <p>Git commit berfungsi untuk menyimpan seluruh perubahan yang ada pada staging 
+        area. Pesan commit sebaiknya berisi penjelasan singkat mengenai perubahan yang 
+        dilakukan.  </p>
+        <p>f. Git Log</p>
+        <p>Git log digunakan untuk menampilkan daftar commit yang telah dilakukan pada 
+        repository. </p>
+        <p>g. Git Checkout</p>
+        <p>Git checkout berfungsi untuk beralih ke branch atau commit tertentu. </p>
+        <p>h. Git Branch</p>
+        <p>Setiap repository setidaknya mempunyai sebuah cabang yang merupakan cabang 
+        utama biasanya bernama main atau master, kita bisa membuat cabang 
+        tambahan dari cabang utama ini untuk mengembangkan fitur baru, memperbaiki 
+        bug, atau melakukan pekerjaan terpisah tanpa memengaruhi kode di cabang 
+        utama.</p>
+        <p>i. Git Merge</p>
+        <p>Git merge digunakan untuk menggabungkan branch</p>
+        <p>j. Git Push</p>
+        <p>Git push berfungsi untuk mengirim perubahan berupa commit yang dilakukan ke 
+        remote repository. Sebelum bisa melakukan push, kita harus mengatur alamat 
+        tujuan remote repository, cara untuk menambahkannya adalah</p>
+        <p>k. Git Pull</p>
+        <p>Git pull merupakan kebalikan daripada git push, fungsinya adalah untuk 
+        mengambil perubahan dari remote repository dan biasanya digunakan untuk 
+        menggabungkan perubahan dari remote repository ke dalam repository lokal. 
+        Sebelum bisa melakukan pull, repository lokal harus telah terhubung dengan 
+        remote repository-nya.</p>
+        <p>l. Git Fetch</p>
+        <p>Git fetch memiliki fungsi yang mirip dengan git pull namun perintah ini hanya 
+        mengambil perubahan dari remote repository tanpa menggabungkannya 
+        Sama halnya dengan push dan pull, sebelum bisa menggunakan perintah fetch, 
+        kita harus terhubung terlebih dahulu dengan remote repository-nya.</p>
+        <p>m. Git Clone</p>
+        <p>Git clone berfungsi untuk menyalin remote repository milik pribadi maupun milik 
+        orang lain (selama repository yang dimaksud public) ke komputer yang 
+        menjalankan perintah tersebut dan akan tersimpan secara lokal.</p>
+    </div>
+    <footer>Pendidikan Sistem dan Teknologi Informasi</footer>
 </body>
 </html>
